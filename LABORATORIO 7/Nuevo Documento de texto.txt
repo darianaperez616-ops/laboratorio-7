@@ -1,0 +1,8 @@
+¿Qué ventaja tiene la histéresis frente a un umbral simple?
+La histéresis permite definir dos límites en lugar de uno, lo que reduce el encendido y apagado continuo del sistema cuando el valor oscila cerca del punto de activación. Esto mejora el comportamiento del sistema.
+
+¿Por qué el DHT11 necesita al menos 1 segundo entre lecturas?
+El sensor DHT11 tiene una velocidad de muestreo limitada, por lo que necesita un intervalo mínimo para poder generar nuevas mediciones confiables. Leerlo antes de ese tiempo puede provocar errores en los datos.
+
+Compara DHT11 vs DHT22. ¿En qué proyectos conviene cada uno?
+El DHT11 es adecuado para prácticas básicas donde no se requiere alta precisión. El DHT22 es mejor para aplicaciones más avanzadas, ya que mide con mayor exactitud y puede trabajar en condiciones más amplias de temperatura y humedad.
